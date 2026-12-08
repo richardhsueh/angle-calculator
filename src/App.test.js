@@ -1,8 +1,19 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import App from "./App";
 
-test('renders learn react link', () => {
+test("shows the chord length for a 20 cm pentagon", () => {
   render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+  expect(
+    screen.getByRole("heading", { name: /angle calculator/i })
+  ).toBeInTheDocument();
+  expect(screen.getByRole("status")).toHaveTextContent(/11\.76\s*cm/);
+  expect(screen.getByRole("status")).toHaveTextContent(/Angle\s*72°/);
+});
+
+test("updates the chord when a hexagon is selected", async () => {
+  render(<App />);
+  await userEvent.click(screen.getByRole("button", { name: "Hexagon" }));
+  expect(screen.getByRole("status")).toHaveTextContent(/10\.00\s*cm/);
+  expect(screen.getByRole("status")).toHaveTextContent(/Angle\s*60°/);
 });
