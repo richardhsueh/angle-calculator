@@ -590,6 +590,60 @@ function App() {
             </button>
           </section>
         </div>
+
+        <footer className="sheet-footer">
+          <p className="credit">
+            Made by{" "}
+            <a
+              href="https://www.instagram.com/rain__pottery/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @rain__pottery
+            </a>
+          </p>
+          <a
+            className="bmc-button"
+            href="https://www.buymeacoffee.com/richardhsueh"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg
+              className="bmc-icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                d="M5.5 8h11v7.5a4.5 4.5 0 0 1-4.5 4.5h-2a4.5 4.5 0 0 1-4.5-4.5V8Z"
+                fill="#ffffff"
+                stroke="#000000"
+                strokeWidth="1.7"
+                strokeLinejoin="round"
+              />
+              <path
+                d="M16.5 9.5h1.8a2.2 2.2 0 0 1 0 4.4h-1.8"
+                fill="none"
+                stroke="#000000"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+              />
+              <path
+                d="M4.5 8h13"
+                stroke="#000000"
+                strokeWidth="1.7"
+                strokeLinecap="round"
+              />
+              <path
+                d="M9 4.5c0 .9-.7 1.3-.7 2.1M12.5 4.5c0 .9-.7 1.3-.7 2.1"
+                fill="none"
+                stroke="#000000"
+                strokeWidth="1.4"
+                strokeLinecap="round"
+              />
+            </svg>
+            <span>Buy me a coffee</span>
+          </a>
+        </footer>
       </div>
     </main>
   );
